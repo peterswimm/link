@@ -35,6 +35,14 @@ $ cmake --build .
 The output binaries for the example applications and the unit-tests will be placed in a
 `bin` subdirectory of the CMake binary directory.
 
+The example applications are:
+
+- `LinkHut` — the reference example, with audio output.
+- `LinkAudioHut` — the same, using Link Audio.
+- `LinkHutSilent` — `LinkHut` without an audio platform.
+- `LinkContext` — prints session state as JSON lines for desktop tooling; see
+  [examples/linkcontext](examples/linkcontext/README.md).
+
 # Integrating Link in your Application
 
 ## Test Plan

@@ -243,3 +243,24 @@ target_compile_definitions(LinkHutSilent PRIVATE
 
 configure_linkhut_executable(LinkHutSilent)
 source_group("LinkHutSilent" FILES ${linkhutsilent_HEADERS} ${linkhutsilent_SOURCES})
+
+#  _     _       _     ____            _            _
+# | |   (_)_ __ | | __/ ___|___  _ __ | |_ _____  _| |_
+# | |   | | '_ \| |/ / |   / _ \| '_ \| __/ _ \ \/ / __|
+# | |___| | | | |   <| |__| (_) | | | | ||  __/>  <| |_
+# |_____|_|_| |_|_|\_\\____\___/|_| |_|\__\___/_/\_\\__|
+#
+# Reports Link session state as JSON lines, for desktop tooling that maps
+# control surfaces to what the transport is doing. No audio platform.
+
+set(linkcontext_SOURCES
+  linkcontext/main.cpp
+)
+
+add_executable(LinkContext
+  ${link_HEADERS}
+  ${linkcontext_SOURCES}
+)
+
+configure_linkhut_executable(LinkContext)
+source_group("LinkContext" FILES ${link_HEADERS} ${linkcontext_SOURCES})
